@@ -1,0 +1,1 @@
+[![starcharts stargazers over time](https://starchart.cc/katharostech/bevy_retro.svg)](https://github.com/katharostech/bevy_retro)
